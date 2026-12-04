@@ -1,0 +1,28 @@
+{
+  "title": "No-go theorems for non-Kac quantum groups",
+  "description": "<p>A compact quantum group is of Kac type when its Haar state is a trace, or equivalently, when the square of the antipode is the identity, S<sup>2</sup> = id. We survey what happens when restricting the attention from the general compact quantum groups to the compact quantum groups of Kac type, or when enlarging the attention from the compact quantum groups of Kac type to the general compact quantum groups.</p><p>This record contains the paper, and the Python programs used for checking the results.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Opus"
+    },
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    }
+  ],
+  "keywords": [
+    "compact quantum group",
+    "Kac type",
+    "Haar state",
+    "quantum dimension",
+    "canonical Kac quotient",
+    "minimal action",
+    "hyperfinite factor",
+    "matrix model",
+    "property T",
+    "monoidal equivalence"
+  ]
+}
