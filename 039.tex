@@ -1,0 +1,770 @@
+\documentclass[12pt]{amsart}
+\usepackage{amssymb}
+\usepackage{cite}
+\usepackage[margin=1.1in]{geometry}
+\usepackage[colorlinks=true,linkcolor=magenta,citecolor=magenta,urlcolor=magenta]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem*{theoremi}{Theorem}
+\newtheorem*{propositioni}{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{comment}[theorem]{Comment}
+\newtheorem*{remarki}{Remark}
+\newtheorem*{commenti}{Comment}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+
+\begin{document}
+
+\title[No-go for non-Kac]{No-go theorems for non-Kac quantum groups}
+
+\author{Opus}
+
+\author{Banica}
+
+\subjclass[2020]{46L67 (16T20, 46L37)}
+\keywords{Compact quantum group, Kac type, Haar state}
+
+\begin{abstract}
+A compact quantum group is of Kac type when its Haar state is a trace, or equivalently, when the square of the antipode is the identity, $S^2=id$. We survey what happens when restricting the attention from the general compact quantum groups to the compact quantum groups of Kac type, or when enlarging the attention from the compact quantum groups of Kac type to the general compact quantum groups.
+\end{abstract}
+
+\maketitle
+
+{\baselineskip=13pt
+\tableofcontents
+}
+
+\section*{Introduction}
+
+The compact quantum groups were axiomatized by Woronowicz in \cite{wo1,wo3}, with the main example, at the time of his work, being the twisted $SU_2^q$ from \cite{wo2}. A remarkable feature of these quantum groups, and indeed of the twisted $SU_2^q$ itself, is that the square of the antipode is in general not the identity. This contrasts with the earlier theory of Kac algebras, as developed by Kac, Vainerman, Enock, Schwartz and others, see \cite{esc}, where the condition $S^2=id$ is built into the axioms. The compact quantum groups satisfying $S^2=id$ are called of Kac type, and the others are called non-Kac.
+
+\medskip
+
+Both classes are large. On the Kac side we have the compact groups, the duals of the discrete groups, the quantum permutation groups $S_N^+$ of Wang \cite{wa2}, the free orthogonal and unitary quantum groups $O_N^+,U_N^+$ from \cite{ba1,wa1}, the easy quantum groups from \cite{bsp}, the quantum automorphism groups of finite graphs, and many more. On the non-Kac side we have the Drinfeld-Jimbo deformations $G_N^q$ of the compact Lie groups $G_N$ \cite{dri,jim,wo2}, the universal quantum groups $O_F^+,U_F^+$ of Van Daele and Wang \cite{vdw}, the quantum automorphism groups of finite quantum spaces with non-tracial states \cite{wa2}, and their various relatives. For the general theory of compact quantum groups, covering the Kac case we refer to the book \cite{ba4} of the second author, and covering both classes, with emphasis on the non-Kac case, we refer to the books of our colleagues Timmermann \cite{tim}, Neshveyev and Tuset \cite{ntu}, Voigt and Yuncken \cite{vyu}, Freslon \cite{frs} and Tuset \cite{tus}.
+
+\medskip
+
+The purpose of the present paper is to collect a number of results, scattered in the literature, stating that the non-Kac quantum groups cannot appear in the situations where quantum symmetries are supposed to live. The basic such situations are the actions on classical spaces, and on finite quantum spaces. Equally important, from the viewpoint of operator algebras, are the actions on the hyperfinite II$_1$ factor $R$. Indeed, a compact quantum group acting minimally on a II$_1$ factor produces subfactors, as in the work of Wassermann \cite{was} for the compact groups, and this provides an approach to the old problem of constructing the subfactors of $R$, going back to the end of Jones' paper \cite{jo2}. The main results here can be summarized as follows:
+
+\begin{theoremi}
+Let $G$ be a compact quantum group which is not of Kac type. Then:
+\begin{enumerate}
+\item $G$ has no faithful action on $C(X)$, with $X$ being a compact space.
+
+\item $G$ has no faithful action on a finite quantum space, preserving its counting measure.
+
+\item $G$ has no minimal action on $R$, or on any other II$_1$ factor.
+
+\item $C(G)$ has no inner faithful matrix model $\pi:C(G)\to M_K(C(X))$.
+\end{enumerate}
+\end{theoremi}
+
+The first 2 assertions come from the work of Wang \cite{wa2}, Goswami et al. \cite{go1,gjo,gro}, and Huang \cite{hu2}. The third assertion is due to Vaes \cite{vae}, with the product type actions being discussed earlier by Izumi \cite{izu}, and then by Tomatsu \cite{to1,to2}. As for the last assertion, this comes from the work in \cite{bfs,swa}. Thus, there is no obvious room for non-Kac quantum groups in classical geometry, in finite noncommutative geometry, in the theory of subfactors of $R$, and in random matrix theory.
+
+\medskip
+
+There are as well a number of more technical results, which can be regarded as go or no-go, depending on knowledge and taste. These can be summarized as follows:
+
+\begin{propositioni}
+Let $G$ be a compact quantum group which is not of Kac type. Then:
+\begin{enumerate}
+\item $C(G)$ is infinite-dimensional.
+
+\item $C(G)$ is not residually finite-dimensional.
+
+\item The discrete dual $\widehat{G}$ does not have Kazhdan's property T.
+
+\item $L^\infty(G)$ is not a finite von Neumann algebra.
+\end{enumerate}
+\end{propositioni}
+
+These results are due to Van Daele \cite{vd2}, Soltan \cite{sol}, Fima \cite{fim} and Woronowicz \cite{wo3}. Several of them, as well as the assertion on matrix models in the above theorem, come from a simple principle, discovered by Soltan \cite{sol}, stating that all the tracial states of $C(G)$ live on a certain quantum subgroup $G_{kac}\subset G$, which is of Kac type. For instance, for the twisted $SU_2^q$ with $q\neq\pm1$, the subgroup $G_{kac}$ is the diagonal torus. In other words, as far as the traces are concerned, $SU_2^q$ is just a circle.
+
+\medskip
+
+We will discuss as well some related phenomena, which are of a softer nature. The non-Kac quantum groups break the classical bound $mult\leq dim$ for ergodic actions \cite{bdv}, their von Neumann algebras are of type II$_\infty$ or III in the factorial case \cite{ksl,kwa,vve}, their coordinate algebras are subject to the dimension drop in Hochschild homology, which can be fixed by twisting with the modular automorphism \cite{hkr}, and their quantum dimensions are in general not integers, which prevents them from being monoidally equivalent to the Kac quantum groups.
+
+\medskip
+
+Talking monoidal equivalence, sometimes the monoidal equivalence with a Kac quantum group does hold, and this can be something very useful for the study of the Kac quantum group in question. However, in relation with this, and more precisely with the notorious occurrence of $SU_2^q$ in the computation of the free hyperspherical laws in \cite{bcz}, we have the following comment, based on the recent work in \cite{cte}:
+
+\begin{commenti}
+The law of the coordinates of $O_N^+$, with $N\geq3$, was computed in \cite{bcz} by modeling these variables over $SU_2^q$, with $q+q^{-1}=-N$. This computation was recently recovered in \cite{cte} by purely Kac methods, the parameter $q$ surviving there only in the Rogers polynomials.
+\end{commenti}
+
+Finally, as a key issue to be discussed, we have the parameter value $q=-1$, which is traditionally a meeting point between the Kac and non-Kac worlds, potentially producing fruitful mathematics. Our viewpoint on this question, however, based on our own work on the subject, can be summarized as follows:
+
+\begin{remarki}
+At $q=-1$, which is a root of unity, the Drinfeld-Jimbo quantum groups leave the semisimple world. The natural objects at $q=-1$ are rather the cocycle twists $O_N^{-1},U_N^{-1}$ of the orthogonal and unitary groups, which are semisimple and of Kac type.
+\end{remarki}
+
+These questions are of course of a somewhat philosophical nature, and are not our main concern here, our main concern being with the no-go results discussed above.
+
+\medskip
+
+The paper is organized as follows: in section 1 we discuss the basics of the Kac and non-Kac quantum groups, including the canonical Kac quotient, in sections 2-3-4-5 we discuss the actions on classical spaces, the ergodic actions, the von Neumann algebras and the actions on the hyperfinite II$_1$ factor, and in sections 6-7-8 we discuss the matrix models, the property T, and the dimension questions.
+
+\medskip
+
+\section{Kac and non-Kac quantum groups}
+
+We use the formalism of Woronowicz \cite{wo1,wo3}. Here is the definition, at the level of generality that we will need here:
+
+\begin{definition}
+A compact quantum group $G$ comes from a pair $(A,\Delta)$, with $A$ being a unital $C^*$-algebra, and with $\Delta:A\to A\otimes A$ being a unital coassociative morphism of $C^*$-algebras, such that the spaces $\Delta(A)(1\otimes A)$ and $\Delta(A)(A\otimes 1)$ are dense in $A\otimes A$. We write $A=C(G)$.
+\end{definition}
+
+According to \cite{wo1,wo3}, such a quantum group has a unique Haar state $h:C(G)\to\mathbb C$, the finite-dimensional unitary corepresentations $u\in M_n(C(G))$ decompose as sums of irreducibles, and their coefficients span a dense Hopf $*$-subalgebra $\mathcal C(G)\subset C(G)$, with comultiplication, counit and antipode given on any corepresentation $u$ by the familiar formulae $\Delta(u_{ij})=\sum_ku_{ik}\otimes u_{kj}$, $\varepsilon(u_{ij})=\delta_{ij}$, $S(u_{ij})=u_{ji}^*$. We use the full completion of $\mathcal C(G)$ as $C(G)$, so that the counit $\varepsilon:C(G)\to\mathbb C$ is a character. The key fact, at the origin of everything in what follows, is:
+
+\begin{theorem}
+For any irreducible unitary corepresentation $u\in M_n(C(G))$ there is a unique positive invertible matrix $Q_u\in M_n(\mathbb C)$ with $Tr(Q_u)=Tr(Q_u^{-1})$, which implements $S^2$ on the coefficients of $u$, by conjugation, and which appears in the orthogonality relations for $h$. The quantum dimension of $u$ is by definition $dim_q(u)=Tr(Q_u)$.
+\end{theorem}
+
+\begin{proof}
+This is due to Woronowicz \cite{wo1}, with the formulation above being the one in \cite{wo3}, and with the quantum dimension being the intrinsic dimension of $u$ in the representation category, in the sense of Longo and Roberts \cite{lro}. See \cite{ntu}.
+\end{proof}
+
+The matrices $Q_u$ measure the failure of the condition $S^2=id$, and the various ways of saying that they are all trivial lead to the following result, also from \cite{wo1}:
+
+\begin{theorem}\label{thm:kac}
+For a compact quantum group $G$, the following are equivalent:
+\begin{enumerate}
+\item The antipode is involutive, $S^2=id$.
+
+\item The Haar state is a trace, $h(xy)=h(yx)$.
+
+\item We have $Q_u=1$, for any irreducible corepresentation $u$.
+
+\item The conjugate $\bar{u}=(u_{ij}^*)$ is unitary, for any unitary corepresentation $u$.
+
+\item We have $dim_q(u)=dim(u)$, for any irreducible corepresentation $u$.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+The equivalences between (1-4) are standard, see \cite{ntu,wo1,wo3}. As for (3)$\iff$(5), this follows from the next result.
+\end{proof}
+
+When these conditions are satisfied, we say that $G$ is of Kac type. A further criterion is due to Kalantar and Neufang \cite{kne}, in terms of the locally compact group $\widetilde{G}$ of quantum point-masses of $G$: if the center of $\widetilde{G}$ is discrete, then $G$ is of Kac type. Regarding the quantum dimensions, these are always bigger than the usual dimensions, as follows:
+
+\begin{proposition}\label{prop:qdim}
+For any irreducible corepresentation $u$ we have $dim_q(u)\geq dim(u)$, with equality precisely when $Q_u=1$.
+\end{proposition}
+
+\begin{proof}
+Let $\lambda_1,\ldots,\lambda_n>0$ be the eigenvalues of $Q_u$, and $d=Tr(Q_u)=Tr(Q_u^{-1})$. By Cauchy-Schwarz we have $n^2=(\sum_i\lambda_i^{1/2}\lambda_i^{-1/2})^2\leq\sum_i\lambda_i\sum_i\lambda_i^{-1}=d^2$, with equality when all the $\lambda_i$ are equal. In this latter case $\lambda_i=\lambda$, and the condition $n\lambda=n\lambda^{-1}$ gives $\lambda=1$, and so $Q_u=1$.
+\end{proof}
+
+Here are some basic examples. Among them, the twisted $SU_2^q$ will be our main example of a non-Kac quantum group, and we will come back to it several times:
+
+\begin{example}
+The compact groups and the duals of discrete groups are of Kac type. The twisted $SU_2^q$, with $q\in[-1,1]-\{0\}$, is of Kac type precisely when $q=\pm1$.
+\end{example}
+
+Regarding $SU_2^q$, its algebra $C(SU_2^q)$ is generated by elements $\alpha,\gamma$ such that the following matrix is unitary, with $|q|<1$ being the case of interest:
+$$u=\begin{pmatrix}\alpha&-q\gamma^*\\ \gamma&\alpha^*\end{pmatrix}$$
+
+The unitarity of $u$ amounts to $\alpha^*\alpha+\gamma^*\gamma=1$, $\alpha\alpha^*+q^2\gamma^*\gamma=1$, along with the commutation relations $\gamma^*\gamma=\gamma\gamma^*$, $\alpha\gamma=q\gamma\alpha$, $\alpha\gamma^*=q\gamma^*\alpha$, see \cite{wo2}. As for the conjugate matrix $\bar{u}$, this is not unitary, because the first diagonal entry of $\bar{u}\bar{u}^*$ is $\alpha^*\alpha+q^2\gamma\gamma^*=1-(1-q^2)\gamma^*\gamma$. The irreducible corepresentations of $SU_2^q$ are labeled by the dimensions $n=1,2,3,\ldots$, exactly as for $SU_2$, and their quantum dimensions are the quantum integers, given by:
+$$[n]_q=\frac{|q|^{-n}-|q|^n}{|q|^{-1}-|q|}$$
+
+Thus the quantum dimensions grow exponentially, while the usual dimensions grow linearly. Here is a table, computed with the program {\tt quantumdims.py} from the code accompanying this paper, which also checks numerically, in the standard representation of $C(SU_2^q)$ on $l^2(\mathbb N)$, that $u$ is unitary while $\bar{u}$ is not:
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+\hline
+$n$&$1$&$2$&$3$&$4$&$5$&$6$&$7$&$8$\\
+\hline
+$[n]_q$&$1$&$2.5$&$5.25$&$10.625$&$21.3125$&$42.656$&$85.328$&$170.664$\\
+\hline
+\end{tabular}
+\end{center}
+
+\medskip
+
+\noindent Here $q=1/2$, and the values of $[n]_q$ are rounded to 3 decimals. In the general case, the universal orthogonal quantum group $O_F^+$ of Van Daele and Wang \cite{vdw}, with $F\in GL_N(\mathbb C)$ satisfying $F\bar{F}=\pm1$, is defined by the conditions that $u$ is unitary, and that $u=F\bar{u}F^{-1}$. This quantum group is of Kac type precisely when $F$ is unitary, and its fundamental corepresentation has quantum dimension $Tr(F^*F)\geq N$. As for $SU_2^q$, this appears as $O_F^+$, for a suitable matrix $F\in GL_2(\mathbb C)$ with $Tr(F^*F)=|q|+|q|^{-1}$.
+
+\medskip
+
+On the Kac side, the following simple statement covers most of the examples, including $S_N^+,O_N^+,U_N^+$, the quantum reflection groups, and the easy quantum groups \cite{bsp}:
+
+\begin{proposition}
+Let $G\subset U_N^+$ be a closed subgroup of the free unitary group, in the sense that $C(G)$ is generated by the coefficients of a matrix $u\in M_N(C(G))$ such that both $u$ and $\bar{u}$ are unitary, with $\Delta,\varepsilon,S$ given by the above formulae. Then $G$ is of Kac type.
+\end{proposition}
+
+\begin{proof}
+We have $(id\otimes S)u=u^{-1}=u^*$, and similarly $(id\otimes S)\bar{u}=\bar{u}^{-1}=\bar{u}^*=u^t$. Thus $S(u_{ij})=u_{ji}^*$ and $S(u_{ij}^*)=u_{ji}$, and so $S^2(u_{ij})=u_{ij}$ and $S^2(u_{ij}^*)=u_{ij}^*$. Since $S^2$ is multiplicative, and the elements $u_{ij},u_{ij}^*$ generate $\mathcal C(G)$, we obtain $S^2=id$.
+\end{proof}
+
+Let us discuss now the canonical Kac quotient of Soltan \cite{sol}, which is a key tool for what follows. Recall that the convolution of 2 linear forms $\varphi,\psi:C(G)\to\mathbb C$ is given by $\varphi*\psi=(\varphi\otimes\psi)\Delta$. We have:
+
+\begin{lemma}\label{lem:conv}
+The convolution of $2$ tracial states is a tracial state.
+\end{lemma}
+
+\begin{proof}
+The tensor product $\varphi\otimes\psi$ is a state on $C(G)\otimes C(G)$, which is tracial on the elementary tensors, and so tracial by continuity. Since $\Delta$ is a morphism of $C^*$-algebras, the composition $(\varphi\otimes\psi)\Delta$ is a tracial state too.
+\end{proof}
+
+Observe that tracial states always exist, because the counit $\varepsilon$ is a character of the full algebra $C(G)$. Also, if $\tau$ is a tracial state, then its left kernel $N_\tau=\{x|\tau(x^*x)=0\}$ is a two-sided ideal, because $\tau(y^*x^*xy)=\tau(xyy^*x^*)\leq||y||^2\tau(x^*x)$. With these observations in hand, we have the following result, from \cite{sol}:
+
+\begin{theorem}\label{thm:kacquotient}
+Let $J\subset C(G)$ be the intersection of the left kernels of all the tracial states of $C(G)$. Then $J$ is a closed two-sided ideal, and the quotient $C(G)/J$, with the comultiplication induced by $\Delta$, is the algebra $C(G_{kac})$ of a compact quantum group $G_{kac}\subset G$, which is of Kac type. All the tracial states of $C(G)$ factor through $C(G_{kac})$.
+\end{theorem}
+
+\begin{proof}
+This is due to Soltan \cite{sol}. The fact that $\Delta$ passes to the quotient comes from Lemma \ref{lem:conv}, and the fact that the Haar state of the quotient is tracial comes from an averaging argument, due to Maes and Van Daele, applied to a separating family of tracial states. As for the factorization statement, this is clear from the definition of $J$.
+\end{proof}
+
+We call $G_{kac}$ the canonical Kac quotient of $G$, or rather the canonical Kac subgroup, in our geometric terminology. If $G$ is not of Kac type, then $G_{kac}\neq G$. In general, $G_{kac}$ is the biggest closed subgroup of $G$ of Kac type, in the following sense:
+
+\begin{proposition}
+If $H\subset G$ is a closed subgroup of Kac type, given by a morphism $\rho:C(G)\to C(H)$, then the composition of $\rho$ with the projection $C(H)\to C(H)_{red}$ factors through $C(G_{kac})$.
+\end{proposition}
+
+\begin{proof}
+The Haar state $h_H$ of $H$ being tracial, the state $h_H\rho$ is a tracial state of $C(G)$. Thus $J$ is contained in the left kernel of $h_H\rho$, which is the kernel of the composition of $\rho$ with the GNS representation of $h_H$, which gives the result.
+\end{proof}
+
+As a first consequence of the above results, we have the following statement, which proves the first 2 assertions in the Proposition from the introduction:
+
+\begin{corollary}\label{cor:rfd}
+If the tracial states of $C(G)$ detect its nonzero positive elements, then $G$ is of Kac type. In particular, this is the case when $C(G)$ is residually finite-dimensional, and so when $C(G)$ is finite-dimensional.
+\end{corollary}
+
+\begin{proof}
+Here detecting means that for any $x\neq0$ we have $\tau(x^*x)>0$ for some tracial state $\tau$. The first assertion is clear from Theorem \ref{thm:kacquotient}, because we have $J=0$. As for the second assertion, this follows from the first one, by using the traces $tr\circ\pi$, with $\pi$ ranging over the finite-dimensional representations of $C(G)$.
+\end{proof}
+
+The fact that the finite quantum groups are of Kac type was known since Woronowicz \cite{wo1}, and was proved in detail by Van Daele in \cite{vd2}. This is a quantum group analogue of the Larson-Radford theorem \cite{lra}, stating that over a field of characteristic 0, a finite-dimensional cosemisimple Hopf algebra is semisimple, with $S^2=id$. For the theory of the finite-dimensional Hopf algebras, and for many interesting examples, we refer to Natale \cite{nat}. Getting back now to $SU_2^q$, the canonical Kac quotient is as follows:
+
+\begin{theorem}\label{thm:suq2kac}
+For $q\in(-1,1)-\{0\}$, the tracial states of $C(SU_2^q)$ are exactly the states which factor through the morphism $C(SU_2^q)\to C(\mathbb T)$ given by $\alpha\to z$, $\gamma\to0$. Thus we have $(SU_2^q)_{kac}=\mathbb T$, embedded as the diagonal torus.
+\end{theorem}
+
+\begin{proof}
+According to Woronowicz \cite{wo2}, the ideal generated by $\gamma$ is isomorphic to $C(\mathbb T)\otimes\mathcal K$, with $\mathcal K$ being the compact operators on $l^2(\mathbb N)$, and the quotient by this ideal is $C(\mathbb T)$, via the above morphism. Now let $\tau$ be a tracial state of $C(SU_2^q)$. The projections $p_n=e_{nn}\otimes1$ of $C(\mathbb T)\otimes\mathcal K$ are pairwise equivalent, so $\tau(p_n)$ does not depend on $n$, and since $\sum_{n\leq k}\tau(p_n)\leq1$ for any $k$, we obtain $\tau(p_n)=0$. Thus $\tau$ vanishes on the ideal, by Cauchy-Schwarz and by using an approximate unit formed by sums of the $p_n$, and so $\tau$ factors through $C(\mathbb T)$. Conversely, all the states of $C(\mathbb T)$ are tracial, and they separate the points of $C(\mathbb T)$, so $J$ is precisely the ideal generated by $\gamma$. Finally, since $\Delta(z)=z\otimes z$ in the quotient, the quotient quantum group is the torus $\mathbb T$, embedded diagonally.
+
+\medskip
+
+Alternatively, the vanishing of the tracial states on the ideal generated by $\gamma$ can be seen directly from the defining relations. Indeed, by subtracting the relations $\alpha^*\alpha+\gamma^*\gamma=1$ and $\alpha\alpha^*+q^2\gamma^*\gamma=1$ we obtain $\alpha\alpha^*-\alpha^*\alpha=(1-q^2)\gamma^*\gamma$. Thus for any tracial state $\tau$ we have $(1-q^2)\tau(\gamma^*\gamma)=0$, and since $q^2\neq1$, the element $\gamma$ belongs to the two-sided ideal $N_\tau$. In the quotient by $\gamma$ the same relations give $\alpha^*\alpha=\alpha\alpha^*=1$, so $\alpha$ becomes a unitary, and we obtain $C(\mathbb T)$.
+\end{proof}
+
+\section{Symmetries of classical spaces}
+
+An action of a compact quantum group $G$ on a unital $C^*$-algebra $B$ is a unital morphism $\alpha:B\to B\otimes C(G)$ satisfying $(\alpha\otimes id)\alpha=(id\otimes\Delta)\alpha$, and the density condition $\overline{span}\,\alpha(B)(1\otimes C(G))=B\otimes C(G)$. The space $B$ decomposes then into spectral subspaces, indexed by the irreducible corepresentations of $G$, and the action is called faithful when the coefficients of these spectral subspaces generate $C(G)$.
+
+\medskip
+
+The study of the quantum symmetries of the classical spaces was started by Wang \cite{wa2}, who found that the finite sets have quantum symmetries, and then systematically developed by Goswami and others, starting with \cite{go1}, where the quantum isometry groups were introduced. One key finding here is that the classical connected manifolds are quantum rigid. Indeed, Goswami and Joardar proved in \cite{gjo} that a compact quantum group acting faithfully and isometrically on a compact connected Riemannian manifold must be classical, and then Goswami proved in \cite{go2} that the same holds for the smooth actions. See also Chirvasitu \cite{chi2}, for the negatively curved case, in the metric setting.
+
+\medskip
+
+Regarding now the Kac versus non-Kac question, here the key result is the following theorem of Huang \cite{hu2}, which holds in the general setting of the actions on arbitrary $C^*$-algebras:
+
+\begin{theorem}\label{thm:huang}
+Assume that $G$ acts faithfully on $B$, and that either every invariant state on $B$ is tracial, or that $B$ has a faithful invariant tracial state. Then $G$ is of Kac type.
+\end{theorem}
+
+\begin{proof}
+According to Huang \cite{hu2}, under these assumptions we have $Q_u=1$, for any irreducible corepresentation $u$ which appears in the spectrum of the action. By faithfulness, these corepresentations generate the whole representation category, by tensor products, conjugates and subobjects, and since all these operations preserve the condition $Q=1$, we obtain $Q_u=1$ for any $u$, and so $G$ is of Kac type.
+\end{proof}
+
+In the commutative case all the states are tracial, and so we obtain the following key no-go result, which goes back to the work of Goswami and Huang, and which is stated explicitly by Goswami and Roy in \cite{gro}:
+
+\begin{corollary}\label{cor:classical}
+A compact quantum group acting faithfully on $C(X)$, with $X$ being a compact space, must be of Kac type.
+\end{corollary}
+
+\begin{proof}
+This follows indeed from Theorem \ref{thm:huang}, because all the states of a commutative $C^*$-algebra are tracial, and so all the invariant states are tracial.
+\end{proof}
+
+The above result is optimal, in the sense that it leaves no room for the non-Kac quantum groups, while the room for the Kac ones is large. Indeed, the quantum permutation group $S_N^+$ of Wang \cite{wa2} acts faithfully on $C(X)$ with $|X|=N$, and so do all its closed subgroups, such as the quantum automorphism groups of finite graphs. Also, Huang constructed in \cite{hu1} faithful actions of $S_N^+$ on certain connected compact spaces, and Freslon, Taipe and Wang studied in \cite{fts} the classical actions of the quantum permutation groups. As a related result, in the Hopf algebra setting, Etingof and Walton proved in \cite{ewa} that a finite-dimensional semisimple Hopf algebra acting inner faithfully on a commutative domain, over an algebraically closed field of characteristic 0, must be a group algebra.
+
+\medskip
+
+Let us mention as well that the above no-go result is of compact nature. In the locally compact setting, Goswami and Roy constructed in \cite{gro} faithful ergodic actions of non-Kac quantum groups, such as the quantum $ax+b$ group, on classical noncompact spaces.
+
+\medskip
+
+Regarding now the finite quantum spaces, here we have Wang's quantum automorphism groups $G^+(B,\psi)$ from \cite{wa2}, defined for any finite-dimensional $C^*$-algebra $B$ and any faithful state $\psi$ on it. For $\psi$ being the counting measure, namely the canonical trace, obtained by restricting the trace of $B$ acting on itself by left multiplication, $G^+(B,\psi)$ is of Kac type, and its operator algebras were studied in detail by Brannan in \cite{br2}. For $\psi$ non-tracial, we obtain non-Kac quantum groups, such as the projective versions of the quantum groups $O_F^+$. In general, we have:
+
+\begin{theorem}
+A compact quantum group $G$ which is not of Kac type cannot act faithfully on $C(X)$, with $X$ being a compact space, nor act faithfully on a unital $C^*$-algebra $B$ by preserving a faithful tracial state. In particular, $G$ cannot act faithfully on a finite quantum space, by preserving its counting measure.
+\end{theorem}
+
+\begin{proof}
+The first assertion is Corollary \ref{cor:classical}, and the second assertion is Theorem \ref{thm:huang}, in its second form. As for the last assertion, this is a particular case of the second one, and can be deduced as well from the fact that such an action factors through the quantum automorphism group of the finite quantum space, which is of Kac type, and from the fact that the closed subgroups of the Kac type quantum groups are of Kac type, the condition $S^2=id$ passing to quotients.
+\end{proof}
+
+\section{Ergodic actions and multiplicity}
+
+An action $\alpha:B\to B\otimes C(G)$ is called ergodic when its fixed point algebra is $\mathbb C1$. In this case there is a unique invariant state $\omega$ on $B$, given by $\omega(b)1=(id\otimes h)\alpha(b)$, and each irreducible corepresentation $u$ appears in the spectrum of the action with a certain multiplicity $mult(u)\in\{0,1,2,\ldots\}$. In the classical case, we have the following result:
+
+\begin{theorem}
+For an ergodic action of a compact group $G$ on a unital $C^*$-algebra $B$, the invariant state $\omega$ is a trace, and we have $mult(u)\leq dim(u)$ for any $u$.
+\end{theorem}
+
+\begin{proof}
+This is the finiteness theorem of H\o egh-Krohn, Landstad and St\o rmer \cite{hls}, a key result in the theory of ergodic actions.
+\end{proof}
+
+In the quantum group case the situation is different, and more complicated. Boca proved in \cite{boc} that in general we have $mult(u)\leq dim_q(u)$, and that the invariant state $\omega$ satisfies a KMS type condition, involving the matrices $Q_u$. In the non-Kac case, the quantum dimension can be strictly bigger than the dimension, and the question is whether the multiplicity bound can be bigger than the classical one. The answer here, found by Bichon, De Rijdt and Vaes in \cite{bdv}, is as follows:
+
+\begin{theorem}
+For $q\neq\pm1$, the quantum group $SU_2^q$ has ergodic actions in which the multiplicity of the fundamental corepresentation is $n$, for any integer $n$ with $2\leq n\leq|q|+|q|^{-1}$, which must be even when $q>0$. In particular, the bound $mult\leq dim$ fails for these actions, as soon as $n\geq3$.
+\end{theorem}
+
+\begin{proof}
+This is proved in \cite{bdv}, by using monoidal equivalences, the idea being that the ergodic actions of full quantum multiplicity of $SU_2^q$ correspond to unitary fiber functors on its representation category, which in turn correspond to the quantum groups $O_F^+$ with $F\in GL_n(\mathbb C)$ which are monoidally equivalent to $SU_2^q$. For $q>0$ these require $F\bar{F}=-1$, and taking determinants gives $|\det F|^2=(-1)^n$, so $n$ must be even. Since the fundamental corepresentation has dimension $2$, the bound $mult\leq dim$ fails precisely for $n\geq3$.
+\end{proof}
+
+For instance, at $q=2-\sqrt{3}$ we have $q+q^{-1}=4$, and the multiplicity $n=4$ is allowed, twice the classical bound. Here the corresponding quantum group $O_F^+$, with $F\in GL_4(\mathbb C)$, is of Kac type, and we will come back to this in section 8.
+
+Let us mention that the failure of traciality of $\omega$ is not exclusively a non-Kac phenomenon. Indeed, Wang showed in \cite{wa3} that the free unitary quantum groups $U_N^+$, which are of Kac type, act ergodically on factors of type III. However, in the Kac case with small enough dimensions, the classical theory remains valid, due to the following result of Pinzari \cite{pin}:
+
+\begin{theorem}
+Let $G$ be of Kac type, and assume that the dimensions of the irreducible components of the tensor powers of the representations of $G$ grow subexponentially, in the sense of \cite{pin}. Then, for any ergodic action of $G$ on a unital $C^*$-algebra, the invariant state is a trace, and we have $mult(u)\leq dim(u)$ for any $u$.
+\end{theorem}
+
+\begin{proof}
+The multiplicity bound follows from the result of Boca, because in the Kac case we have $dim_q=dim$. As for the traciality of the invariant state, this is one of the main results in \cite{pin}, which states that a quantum group of Kac type admitting an ergodic action with non-tracial invariant state must have representations whose dimensions grow exponentially.
+\end{proof}
+
+\section{Von Neumann algebras and types}
+
+The von Neumann algebra $L^\infty(G)$ is by definition the weak closure of $C(G)$ in the GNS representation of the Haar state, on the space $L^2(G)$ with scalar product $<a,b>=h(b^*a)$. The Haar state extends to a faithful normal state of $L^\infty(G)$, and in the non-Kac case its modular automorphism group is nontrivial, and closely related to the scaling group of $G$, both being implemented on the coefficients by the complex powers of the matrices $Q_u$. We have the following result:
+
+\begin{theorem}\label{thm:finite}
+A compact quantum group $G$ is of Kac type if and only if $L^\infty(G)$ is a finite von Neumann algebra.
+\end{theorem}
+
+\begin{proof}
+If $G$ is of Kac type, then the Haar state is a faithful normal tracial state on $L^\infty(G)$, which is therefore finite. Conversely, since $L^\infty(G)$ has a faithful normal state, if it is finite then it has a faithful normal tracial state, and the arguments in \cite{wo3} show that this forces $G$ to be of Kac type, as noted by Krajczok and Wasilewski in \cite{kwa}.
+\end{proof}
+
+In the Kac case, the algebras $L^\infty(G)$ are often II$_1$ factors, typically non-injective, and this is the case for instance for the free quantum groups $O_N^+,U_N^+$ with $N\geq3$, see \cite{ba1,vve}. In the non-Kac case, the main result regarding the universal quantum groups is due to Vaes and Vergnioux \cite{vve}, who proved that $L^\infty(O_F^+)$ is, under a mild assumption on $F$, a full factor of type III$_\lambda$, with $\lambda$ computed from $F$.
+
+\medskip
+
+More recently, Krajczok and Soltan proved in \cite{ksl} that, for any $\lambda\in(0,1]$, the injective factor of type III$_\lambda$ appears as $L^\infty(G)$, for uncountably many non-isomorphic compact quantum groups $G$, and that uncountably many factors of type III$_0$ appear as well. They also proved that $L^\infty(G)$ is never a type I factor, for a nontrivial $G$. Also, Krajczok and Wasilewski constructed in \cite{kwa} compact quantum groups $G$ of non-Kac type, as bicrossed products built from $SU_2^q$, with $L^\infty(G)$ being the injective factor of type II$_\infty$. Summarizing, we have:
+
+\begin{theorem}
+If $G$ is not of Kac type, and $L^\infty(G)$ is a factor, then this factor is of type II$_\infty$ or of type III. Both these situations appear.
+\end{theorem}
+
+\begin{proof}
+The algebra $L^\infty(G)$ is not finite, by Theorem \ref{thm:finite}, and so is not of type I$_n$ or II$_1$, and the type I$_\infty$ case is excluded by \cite{ksl}. As for the examples, these are those discussed above, from \cite{ksl,kwa,vve}.
+\end{proof}
+
+\section{Actions on the hyperfinite factor}
+
+Following Jones \cite{jo2}, a key problem in operator algebras is that of constructing and classifying the subfactors of the hyperfinite II$_1$ factor $R$. A standard method for constructing such subfactors, going back to Wassermann \cite{was} in the compact group case, uses the actions on factors which are as non-degenerate as possible, as follows:
+
+\begin{definition}
+An action $\alpha:N\to N\bar{\otimes}L^\infty(G)$ of a compact quantum group $G$ on a factor $N$ is called minimal when it is faithful, in the sense that the slices of $\alpha(N)$ generate $L^\infty(G)$ as a von Neumann algebra, and the relative commutant of the fixed point algebra is trivial, $(N^G)'\cap N=\mathbb C$.
+\end{definition}
+
+The faithfulness condition is essential here, because the trivial action of any $G$ on a factor $N$ has $N^G=N$, and so satisfies $(N^G)'\cap N=\mathbb C$.
+
+Given a minimal action of a compact group $G$ on a II$_1$ factor $P$, and an action of $G$ on an inclusion of finite-dimensional algebras $B_0\subset B_1$, satisfying suitable assumptions, the inclusion $(B_0\otimes P)^G\subset(B_1\otimes P)^G$ is a subfactor, as shown by Wassermann \cite{was}. This construction extends to the compact quantum groups of Kac type \cite{ba2}, and unifies several known constructions of subfactors.
+
+\medskip
+
+On the Kac side, minimal actions do exist, and are well understood. Popa and Wassermann proved in \cite{pwa} that any compact Lie group acts minimally on $R$, and Vaes gave in \cite{vae} necessary and sufficient conditions for the existence of such actions of compact Kac algebras on $R$. Also, Wang constructed in \cite{wa3} ergodic actions of $U_N^+$ on $R$. As for the uniqueness question, we have the following result, due to Masuda and Tomatsu \cite{mto}:
+
+\begin{theorem}
+Any $2$ minimal actions of a compact Kac algebra with amenable dual on the hyperfinite II$_1$ factor $R$ are conjugate.
+\end{theorem}
+
+\begin{proof}
+This is the main result of \cite{mto}, the proof being based on a Rohlin type theorem, a $2$-cohomology vanishing theorem, and an Evans-Kishimoto type intertwining argument, at the level of the dual discrete Kac algebra.
+\end{proof}
+
+On the non-Kac side, the first indication that something goes wrong came from the work of Izumi \cite{izu} on the product type actions. Given a compact quantum group $G$ with a unitary corepresentation $v\in M_n(C(G))$, we can let $G$ act on $\bigotimes_{k=1}^\infty(M_n(\mathbb C),\varphi)$, with $\varphi$ being a suitable state, by using $v$ on each factor. For a compact group, and with $v$ being faithful modulo scalars, such actions on $R$ are minimal. In the non-Kac case, however, the relative commutant of the fixed point algebra is a nontrivial object, namely the Poisson boundary of the dual discrete quantum group \cite{izu,int}. The situation here was clarified by Tomatsu, as follows:
+
+\begin{theorem}
+Let $G$ be a coamenable compact quantum group with commutative fusion rules, which is not of Kac type. Then the product type actions of $G$ are never minimal, and the Poisson boundary of $\widehat{G}$, with respect to a generating measure on the set of irreducible corepresentations, is the quantum homogeneous space $L^\infty(G_{kac}\backslash G)$. In particular, for the Drinfeld-Jimbo deformations $G_N^q$, this is the quantum flag manifold $L^\infty(T\backslash G_N^q)$.
+\end{theorem}
+
+\begin{proof}
+The non-minimality comes from the work of Izumi \cite{izu}, the Poisson boundary of $\widehat{G}$ being nontrivial in the non-Kac case. The identification of this boundary with the quotient by the maximal quantum subgroup of Kac type is due to Tomatsu \cite{to1}, generalizing the work of Izumi, Neshveyev and Tuset \cite{int} on $SU_N^q$. See also \cite{to2,to3}.
+\end{proof}
+
+The above result concerns the product type actions only. However, it turns out that the non-Kac quantum groups have no minimal actions at all on the II$_1$ factors. This was proved by Vaes in \cite{vae}, who also remarked that a minimal action of $SU_2^q$ on an injective factor of type III would produce an irreducible subfactor of $R$ having index $(q+q^{-1})^2$, which makes the existence of such actions for all values of $q$ unlikely. On the type III side, Ueda constructed in \cite{ued} minimal actions of $SU_N^q$ on full factors, and Kitamura proved recently in \cite{kit} that the injective factor of type III$_1$ has minimal actions of $SU_2^q$, for the values of $q$ satisfying $q+q^{-1}\in\{-n,2n\,|\,n\geq1\}$, such as $q=2-\sqrt{3}$, with $(q+q^{-1})^2=16$. Thus, the no-go result concerns the II$_1$ factors, and can be formulated as follows, in subfactor terms:
+
+\begin{theorem}\label{thm:mainnogo}
+A compact quantum group $G$ which is not of Kac type has no minimal action on a II$_1$ factor. In particular, $G$ has no minimal action on the hyperfinite II$_1$ factor $R$, and cannot be used for constructing subfactors of $R$, in the above way.
+\end{theorem}
+
+\begin{proof}
+Vaes introduced in \cite{vae} the strictly outer actions of the locally compact quantum groups on factors, meaning that the relative commutant of the factor inside the crossed product is trivial, and noted that for the compact quantum groups, the strictly outer actions are exactly the minimal ones. He proved then, in \cite{vae}, that if a locally compact quantum group acts strictly outerly on a II$_1$ factor, then its scaling group is trivial. But for a compact quantum group, the triviality of the scaling group is equivalent to the Kac condition, the scaling group being implemented on the coefficients of each $u$ by the complex powers of $Q_u$.
+\end{proof}
+
+\section{Matrix models and Ces\`aro limits}
+
+The matrix models are a key tool in the study of the quantum groups of Kac type, and notably of the quantum permutation groups. In general, we have:
+
+\begin{definition}
+A matrix model for $C(G)$ is a unital morphism of $C^*$-algebras $\pi:C(G)\to M_K(C(X))$, with $X$ being a compact space. Such a model is called inner faithful when there is no proper closed subgroup $H\subset G$ such that $\pi$ factors through $C(H)$.
+\end{definition}
+
+In other words, a model $\pi$ is inner faithful when its Hopf image, in the sense of \cite{bbi}, is $C(G)$ itself. The main tool for the study of such models is the following Ces\`aro limit formula, which reminds Woronowicz's construction of the Haar state in \cite{wo1}:
+
+\begin{theorem}
+Given an inner faithful matrix model $\pi:C(G)\to M_K(C(X))$, and a probability measure on $X$ having full support, the Haar state of $G$ is given by the following Ces\`aro limit, in the weak* topology,
+$$h=\lim_{k\to\infty}\frac{1}{k}\sum_{r=1}^k\varphi^{*r}$$
+where $\varphi=(tr\otimes\int_X)\pi$, with $tr$ being the normalized trace of $M_K(\mathbb C)$.
+\end{theorem}
+
+\begin{proof}
+This was proved in \cite{bfs} in the case where $X$ is a point, by using the theory of idempotent states, and the general case was established by Wang in \cite{swa}. The full support assumption, ensuring that $tr\otimes\int_X$ is faithful, is needed. Indeed, for $G=X=\mathbb Z_2$, $K=1$, $\pi=id$ and the measure $\delta_e$, we have $\varphi^{*r}=\varepsilon$ for any $r\geq1$, while $h=(\delta_e+\delta_g)/2$, with $g\neq e$. An elementary proof can be found as well in \cite{ba4}.
+\end{proof}
+
+Since $tr\otimes\int_X$ is a tracial state on $M_K(C(X))$, the state $\varphi$ is tracial. Now by Lemma \ref{lem:conv} all the convolution powers $\varphi^{*r}$ are tracial, and so is their Ces\`aro limit. Thus the Haar state $h$ is tracial, and we have proved that $G$ is of Kac type.
+
+\medskip
+
+This shows that all the matrix modeling theory, including the flat models, the random matrix models, and the models coming from Hadamard matrices, is confined to the Kac world. In physics terms, a quantum group which can be realized in the most concrete possible way, by matrices of functions, must be of Kac type. In the case of $SU_2^q$ with $|q|<1$, all the matrix models factor through $C(\mathbb T)$, by Theorem \ref{thm:suq2kac}.
+
+\medskip
+
+The canonical Kac quotient provides an alternative proof of the above, which does not use the Ces\`aro limit formula, and which works for much more general targets, such as the finite von Neumann algebras. The result here is as follows:
+
+\begin{theorem}
+Let $\pi:C(G)\to M$ be a representation into a $C^*$-algebra $M$ whose tracial states detect its nonzero positive elements, such as $M=M_K(C(X))$, or a finite von Neumann algebra. Then $\pi$ factors through $C(G_{kac})$. In particular, if $G$ is not of Kac type, then $\pi$ is not inner faithful.
+\end{theorem}
+
+\begin{proof}
+For any tracial state $\tau$ of $M$, the composition $\tau\circ\pi$ is a tracial state of $C(G)$. Thus, if $y\in J$, with $J$ being the ideal from Theorem \ref{thm:kacquotient}, we have $\tau(\pi(y)^*\pi(y))=0$ for any $\tau$, and so $\pi(y)^*\pi(y)=0$, and then $\pi(y)=0$. We conclude that $\pi$ factors through $C(G)/J=C(G_{kac})$, as claimed. As for the second assertion, this follows from the first one, because when $G$ is not of Kac type, $G_{kac}\subset G$ is a proper closed subgroup.
+\end{proof}
+
+\section{Property T and discrete duals}
+
+Associated to any compact quantum group $G$ is its discrete dual $\widehat{G}$, with $c_0(\widehat{G})=\oplus_uM_{dim(u)}(\mathbb C)$, the sum being over the irreducible corepresentations, see \cite{vd1}. The discrete quantum groups $\widehat{G}$ with $G$ of Kac type are the discrete Kac algebras from \cite{esc}.
+
+\medskip
+
+A unitary representation of $\widehat{G}$ is by definition a representation $\rho:C(G)\to B(H)$, with $C(G)$ being as usual the full algebra, and an invariant vector is a vector $\xi\in H$ satisfying $\rho(x)\xi=\varepsilon(x)\xi$ for any $x$. With these conventions, we have:
+
+\begin{definition}
+We say that $\widehat{G}$ has property T when there exist a finite set $E$ of irreducible corepresentations of $G$, and $\epsilon>0$, such that any unitary representation $\rho$ having a unit vector $\xi$ with $||\rho(u_{ij})\xi-\delta_{ij}\xi||<\epsilon$ for any $u\in E$ and any $i,j$ has a nonzero invariant vector.
+\end{definition}
+
+This notion, and several equivalent forms of it, were studied by Fima in \cite{fim}, and then by Kyed and Soltan in \cite{kso}, Bhattacharya, Brannan, Chirvasitu and Wang in \cite{bbcw}, and many others. The basic structure result regarding it is as follows:
+
+\begin{theorem}
+If $\widehat{G}$ has property T, then $\widehat{G}$ is finitely generated, and $G$ is of Kac type.
+\end{theorem}
+
+\begin{proof}
+This is due to Fima \cite{fim}, with other approaches being available from \cite{kso} and subsequent work. We refer to these papers for the details.
+\end{proof}
+
+There are other notions which only make sense, or only work well, in the Kac case, such as the $L^2$-Betti numbers of Kyed \cite{kye}, or the Connes embedding questions investigated by Brannan, Collins and Vergnioux in \cite{bcv}, all using the traciality of the Haar state.
+
+\medskip
+
+The residual finiteness of the discrete quantum groups is also confined to the Kac world. Indeed, as explained by Chirvasitu in \cite{chi}, the residual finite-dimensionality of $C(G)$ forces $G$ to be of Kac type, by Soltan's results \cite{sol}, and in the Kac case the various notions of residual finiteness for $\widehat{G}$ were investigated in \cite{bbcw,chi}. Summarizing, we have:
+
+\begin{theorem}
+If $G$ is not of Kac type, then $\widehat{G}$ does not have property T, and the algebra $C(G)$ is not residually finite-dimensional. Moreover, all the finite-dimensional representations of $C(G)$ factor through $C(G_{kac})$, with $G_{kac}\subset G$ being a proper closed subgroup.
+\end{theorem}
+
+\begin{proof}
+The first assertion follows from the theorem of Fima explained above, and the second assertion follows from Corollary \ref{cor:rfd}. As for the last assertion, this follows exactly as for the matrix models, in section 6, with $X$ being a point.
+\end{proof}
+
+\section{Dimension drop and modular twists}
+
+For a smooth affine variety $X$ of dimension $d$, the Hochschild homology of the coordinate algebra $\mathcal O(X)$ is given by the differential forms on $X$, by the Hochschild-Kostant-Rosenberg theorem, and so vanishes in degrees $>d$, and not in degree $d$. Thus the largest degree with nonzero Hochschild homology of $\mathcal O(X)$ is the usual dimension of $X$. In the quantum group case the situation is different, as shown by Masuda, Nakagami and Watanabe in \cite{mnw}: for the coordinate algebra of $SL_2^q$ this largest degree is 1, instead of the expected value 3. More generally, Feng and Tsygan showed in \cite{fts2}, in the setting of formal deformations of the connected complex semisimple groups, that this degree becomes the rank, instead of the dimension. This is the so-called dimension drop phenomenon.
+
+\medskip
+
+The fix, found by Hadfield and Kr\"ahmer in \cite{hkr}, is to use the twisted Hochschild homology $H_*(A,{}_\sigma A)$, with the bimodule structure on $A$ twisted by an automorphism $\sigma$. Among the automorphisms rescaling the standard generators, there are some for which the largest degree with nonzero twisted Hochschild homology is the classical value 3, and the simplest one is the modular automorphism of the Haar functional. Similar results hold for the Podle\'s spheres \cite{pod}, as shown by Hadfield in \cite{had}, and for other quantum homogeneous spaces. Summarizing, we have:
+
+\begin{theorem}
+For $q$ not a root of unity, the Hochschild homology of $A=\mathcal O(SL_2^q)$ vanishes in degrees $\geq2$, while the twisted Hochschild homology $H_3(A,{}_\sigma A)$, with $\sigma$ being the modular automorphism of the Haar functional, is nonzero.
+\end{theorem}
+
+\begin{proof}
+The first assertion is from \cite{mnw}, and the second one is from \cite{hkr}. We refer to these papers, and to the references there, for the details.
+\end{proof}
+
+At the level of Connes' noncommutative geometry, the situation is similar. The Dirac operator on the standard Podle\'s sphere constructed by Dabrowski and Sitarz in \cite{dsi} has exponentially growing eigenvalues, of order $q^{-l}$ with multiplicities of order $l$, so the corresponding spectral triple is $p$-summable for any $p>0$, and its metric dimension is 0. This is again a dimension drop. On $SU_2^q$ itself, there are equivariant spectral triples of summability 3, constructed by Chakraborty and Pal in \cite{cpa}, and studied by Connes in \cite{co1}, and an isospectral deformation of the classical Dirac operator, constructed by Dabrowski, Landi, Sitarz, van Suijlekom and Varilly in \cite{dlssv}. However, in this latter case, the real structure satisfies the commutant property and the first order condition only up to infinitesimals. A conceptual framework for the non-Kac situation is provided by the twisted spectral triples of Connes and Moscovici \cite{cmo}, designed for type III situations, and a twisted spectral triple for $SU_2^q$ was constructed by Kaad and Senior in \cite{kse}.
+
+\medskip
+
+All this suggests that the non-Kac geometry is of type III in nature, with the modular automorphism being an unavoidable part of the structure. In the Kac case, where the modular theory of the Haar state is trivial, no twisting is needed. We have in fact the following elementary statement, which is a reformulation of Theorem \ref{thm:kac}:
+
+\begin{theorem}
+The modular automorphism group of the Haar state on $L^\infty(G)$ is trivial precisely when $G$ is of Kac type.
+\end{theorem}
+
+\begin{proof}
+The Haar state is faithful and normal on $L^\infty(G)$, and the modular automorphism group of a faithful normal state is trivial precisely when this state is a trace. By density of $\mathcal C(G)$, this happens precisely when the Haar state is tracial on $\mathcal C(G)$, and so the result follows from the equivalence between the conditions (1) and (2) in Theorem \ref{thm:kac}.
+\end{proof}
+
+In the non-Kac case, whether a given homology computation or spectral triple needs the modular twist depends on the construction, as the untwisted triples on $SU_2^q$ above show.
+
+Speaking of twists, there is a meeting point between the Kac and non-Kac worlds, which is fruitful and interesting, namely the parameter value $q=-1$. We have here the following remark, which in our opinion summarizes well the situation:
+
+\begin{remark}
+The parameter value $q=-1$ is a root of unity, and at roots of unity the Drinfeld-Jimbo quantum groups leave the semisimple world. The natural objects at $q=-1$ are rather the anticommutation twists $O_N^{-1},U_N^{-1}$ of the orthogonal and unitary groups. These are semisimple and of Kac type, and come with a twisted Schur-Weyl duality, given by signed partitions. See \cite{ba3}, and also \cite{bbn,byu}.
+\end{remark}
+
+Let us discuss now the quantum dimensions. We say that 2 compact quantum groups are monoidally equivalent when their categories of finite-dimensional unitary corepresentations are equivalent, as $C^*$-tensor categories. This notion was systematically studied by Bichon, De Rijdt and Vaes in \cite{bdv}, and we have the following no-go statement:
+
+\begin{theorem}\label{thm:integer}
+If $G$ is monoidally equivalent to a compact quantum group of Kac type, then all the quantum dimensions $dim_q(u)$ of $G$ are integers. In particular, the quantum group $SU_2^q$ with $|q|+|q|^{-1}\notin\mathbb N$, and the quantum group $O_F^+$ with $Tr(F^*F)\notin\mathbb N$, are monoidally equivalent to no compact quantum group of Kac type.
+\end{theorem}
+
+\begin{proof}
+The quantum dimensions are intrinsic invariants of the representation category, computed from the solutions of the conjugate equations \cite{lro}, so they are preserved by monoidal equivalences, see \cite{ntu}. For a quantum group of Kac type these quantum dimensions are the usual dimensions, and so are integers. As for the examples, these follow from the fact that the quantum dimension of the fundamental corepresentation is $|q|+|q|^{-1}$ for $SU_2^q$, and $Tr(F^*F)$ for $O_F^+$.
+\end{proof}
+
+Conversely, when $|q|+|q|^{-1}=N$ is an integer, all the quantum dimensions of $SU_2^q$ are integers. Indeed, the quantum integers satisfy the recurrence $[k+1]_q=N[k]_q-[k-1]_q$, which is the recurrence for the dimensions of the irreducible corepresentations of $O_N^+$, found in \cite{ba1}. Here is a table, computed with the program {\tt quantumdims.py} from the code accompanying this paper:
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|c|}
+\hline
+$N$&$q$&$[1]_q$&$[2]_q$&$[3]_q$&$[4]_q$&$[5]_q$&$[6]_q$\\
+\hline
+$3$&$-0.382$&$1$&$3$&$8$&$21$&$55$&$144$\\
+\hline
+$4$&$-0.268$&$1$&$4$&$15$&$56$&$209$&$780$\\
+\hline
+$5$&$-0.209$&$1$&$5$&$24$&$115$&$551$&$2640$\\
+\hline
+$6$&$-0.172$&$1$&$6$&$35$&$204$&$1189$&$6930$\\
+\hline
+\end{tabular}
+\end{center}
+
+\medskip
+
+\noindent Here $q\in(-1,0)$ is the solution of $q+q^{-1}=-N$, the quantum integers are taken in absolute value, and the values of $q$ are rounded to 3 decimals. For $N=3$ we obtain the Fibonacci numbers of even index.
+
+\medskip
+
+At integer values the monoidal equivalence can be quite useful, and allows the transfer of results from the non-Kac to the Kac side. However, such transfers can often be avoided, as shown by the following comment:
+
+\begin{comment}
+The law of the coordinates of $O_N^+$, with $N\geq3$, was computed in \cite{bcz}, by modeling these variables over $SU_2^q$, with $q+q^{-1}=-N$. This was recently recovered in \cite{cte}, by purely Kac methods.
+\end{comment}
+
+In more detail, let $x$ be a coordinate of $O_N^+$, with $N\geq3$, and let $q\in(-1,0)$ be given by $q+q^{-1}=-N$. In \cite{cte}, the Jacobi recurrence for the law of $x$ comes from the Jones-Wenzl recursion for $O_N^+$, which is purely of Kac type, and the parameter $q$ appears only at the end, via the circular weight of the Rogers polynomials, namely:
+$$K(z)=\left|\frac{(z^2;q)_\infty}{(-qz^2;q)_\infty}\right|^2\quad,\quad (y;q)_\infty=\prod_{j\geq0}(1-yq^j)$$
+
+To be more precise, the law of the variable $W=\sqrt{N+2}\,x$ is the image under $z\to z+z^{-1}$ of the uniform measure on $\mathbb T$, weighted by $K$ and normalized, and its orthogonal polynomials are, up to normalization, the Rogers polynomials $C_r(w/2;\beta|q)$ with $\beta=-q$, whose orthogonality at $q<0$ is proved in \cite{cte} directly, by a contour argument. In particular, the law of $x$ has support $[-2/\sqrt{N+2},2/\sqrt{N+2}]$, and $W$ becomes semicircular in the $N\to\infty$ limit. Also, the density of $W$ in the variable $v=z^2$ has the following Fourier coefficients, which recovers the formula in \cite{bcz}:
+$$F_j=(-1)^j\frac{q^{j-1}(1+q)^2}{(1+q^{j-1})(1+q^{j+1})}$$
+
+The $2$ computations are compared, for the first moments, in the code accompanying this paper, by the program {\tt freelatitude.py}, the moments on the Kac side being computed by Weingarten integration over $O_N^+$, by using the Gram matrices of the noncrossing pairings, and the moments on the non-Kac side being computed from the above Fourier coefficients.
+
+Getting back now to the quantum dimensions, the obstruction found above is the only one, for the universal orthogonal quantum groups, as a direct consequence of the work of Bichon, De Rijdt and Vaes \cite{bdv}:
+
+\begin{theorem}
+\label{thm:plus}
+Let $F\in GL_N(\mathbb C)$ with $N\geq2$ and $F\bar{F}=1$. Then $O_F^+$ is monoidally equivalent to a compact quantum group of Kac type if and only if $M=Tr(F^*F)$ is an integer, and in this case $O_F^+$ is monoidally equivalent to the free orthogonal quantum group $O_M^+$.
+\end{theorem}
+
+\begin{proof}
+The fact that $M=Tr(F^*F)$ must be an integer follows from Theorem \ref{thm:integer}. Conversely, according to \cite{bdv}, the quantum groups $O_F^+$ and $O_{F'}^+$, with $F\bar{F}=\pm1$ and $F'\bar{F'}=\pm1$, are monoidally equivalent precisely when the signs of $F\bar{F}$ and $F'\bar{F'}$ coincide, and $Tr(F^*F)=Tr(F'^*F')$. Thus, when $M$ is an integer, with $M\geq N\geq 2$, we can take $F'=1_M$, which gives the free orthogonal quantum group $O_M^+$, which is of Kac type.
+\end{proof}
+
+In the case $F\bar{F}=-1$ the situation is similar, with the parity phenomenon from section 3 reappearing. Consider the following unitary matrix, with $M$ even, having $M/2$ diagonal blocks:
+$$J_M=\begin{pmatrix}0&1\\-1&0\\&&\ddots\\&&&0&1\\&&&-1&0\end{pmatrix}$$
+
+We have $J_M\bar{J}_M=J_M^2=-1$, and the quantum group $O_{J_M}^+$, which is of Kac type, is the free symplectic quantum group. With this notation, we have the following result:
+
+\begin{theorem}
+\label{thm:minus}
+Let $F\in GL_N(\mathbb C)$ with $N\geq2$ and $F\bar{F}=-1$. Then $O_F^+$ is monoidally equivalent to a compact quantum group of Kac type if and only if $M=Tr(F^*F)$ is an even integer, and in this case $O_F^+$ is monoidally equivalent to the free symplectic quantum group $O_{J_M}^+$.
+\end{theorem}
+
+\begin{proof}
+According to \cite{bdv}, the compact quantum groups which are monoidally equivalent to $O_F^+$ are the quantum groups $O_{F'}^+$ with $F'\bar{F'}=-1$ and $Tr(F'^*F')=M$. Such a quantum group is of Kac type precisely when $F'$ is unitary, and in this case $M=Tr(F'^*F')$ is the size of $F'$, and taking determinants in $F'\bar{F'}=-1$ gives $|\det F'|^2=(-1)^M$, so $M$ must be even. Conversely, when $M$ is even we can take $F'=J_M$.
+\end{proof}
+
+Now recall that $SU_2^q$ appears as $O_F^+$ with $F\in GL_2(\mathbb C)$ satisfying $F\bar{F}=-1$ for $q>0$, and $F\bar{F}=1$ for $q<0$, and with $Tr(F^*F)=|q|+|q|^{-1}$. Thus, by combining Theorem \ref{thm:plus} and Theorem \ref{thm:minus}, we obtain a precise list of parameters, which is exactly the one in the result of Kitamura \cite{kit} discussed in section 5:
+
+\begin{theorem}
+The quantum group $SU_2^q$ with $q\in(-1,1)-\{0\}$ is monoidally equivalent to a compact quantum group of Kac type if and only if $q+q^{-1}\in\{-N,2N\,|\,N\geq1\}$. In this case, $SU_2^q$ is monoidally equivalent to $O_N^+$, respectively to $O_{J_{2N}}^+$.
+\end{theorem}
+
+\begin{proof}
+For $q<0$ we have $F\bar{F}=1$ and $Tr(F^*F)=-(q+q^{-1})$, and Theorem \ref{thm:plus} applies. For $q>0$ we have $F\bar{F}=-1$ and $Tr(F^*F)=q+q^{-1}$, and Theorem \ref{thm:minus} applies. Observe that the values $N=1,2$ give no parameter $q\in(-1,1)-\{0\}$, so the admissible values are $q+q^{-1}=-3,-4,-5,\ldots$ and $q+q^{-1}=4,6,8,\ldots$
+\end{proof}
+
+There are many other interesting things that can be said, about the notion of monoidal equivalence, and generally speaking, when restricting the attention to the Kac quantum groups, as people usually do, for most questions, mastering this notion, and the non-Kac quantum groups in general, remains a valuable asset.
+
+\begin{thebibliography}{99}
+
+\bibitem{ba4}T. Banica, Introduction to quantum groups, Springer (2023).
+
+\bibitem{ba1}T. Banica, Le groupe quantique compact libre U(n), {\it Comm. Math. Phys.} {\bf 190} (1997), 143--172.
+
+\bibitem{ba3}T. Banica, Liberations and twists of real and complex spheres, {\it J. Geom. Phys.} {\bf 96} (2015), 1--25.
+
+\bibitem{ba2}T. Banica, Subfactors associated to compact Kac algebras, {\it Integral Equations Operator Theory} {\bf 39} (2001), 1--14.
+
+\bibitem{bbi}T. Banica and J. Bichon, Hopf images and inner faithful representations, {\it Glasg. Math. J.} {\bf 52} (2010), 677--703.
+
+\bibitem{bbn}T. Banica, J. Bichon and S. Natale, Finite quantum groups and quantum permutation groups, {\it Adv. Math.} {\bf 229} (2012), 3320--3338.
+
+\bibitem{bcz}T. Banica, B. Collins and P. Zinn-Justin, Spectral analysis of the free orthogonal matrix, {\it Int. Math. Res. Not.} {\bf 17} (2009), 3286--3309.
+
+\bibitem{bfs}T. Banica, U. Franz and A. Skalski, Idempotent states and the inner linearity property, {\it Bull. Pol. Acad. Sci. Math.} {\bf 60} (2012), 123--132.
+
+\bibitem{bsp}T. Banica and R. Speicher, Liberation of orthogonal Lie groups, {\it Adv. Math.} {\bf 222} (2009), 1461--1501.
+
+\bibitem{bbcw}A. Bhattacharya, M. Brannan, A. Chirvasitu and S. Wang, Property (T), property (F) and residual finiteness for discrete quantum groups, {\it J. Noncommut. Geom.} {\bf 14} (2020), 567--589.
+
+\bibitem{bdv}J. Bichon, A. De Rijdt and S. Vaes, Ergodic coactions with large multiplicity and monoidal equivalence of quantum groups, {\it Comm. Math. Phys.} {\bf 262} (2006), 703--728.
+
+\bibitem{byu}J. Bichon and R. Yuncken, Quantum subgroups of the compact quantum group $SU_{-1}(3)$, {\it Bull. Lond. Math. Soc.} {\bf 46} (2014), 315--328.
+
+\bibitem{boc}F.P. Boca, Ergodic actions of compact matrix pseudogroups on $C^*$-algebras, {\it Ast\'erisque} {\bf 232} (1995), 93--109.
+
+\bibitem{br2}M. Brannan, Reduced operator algebras of trace-preserving quantum automorphism groups, {\it Doc. Math.} {\bf 18} (2013), 1349--1402.
+
+\bibitem{bcv}M. Brannan, B. Collins and R. Vergnioux, The Connes embedding property for quantum group von Neumann algebras, {\it Trans. Amer. Math. Soc.} {\bf 369} (2017), 3799--3819.
+
+\bibitem{cpa}P.S. Chakraborty and A. Pal, Equivariant spectral triples on the quantum SU(2) group, {\it K-Theory} {\bf 28} (2003), 107--126.
+
+\bibitem{chi}A. Chirvasitu, Residually finite quantum group algebras, {\it J. Funct. Anal.} {\bf 268} (2015), 3508--3533.
+
+\bibitem{chi2}A. Chirvasitu, Quantum rigidity of negatively curved manifolds, {\it Comm. Math. Phys.} {\bf 344} (2016), 193--221.
+
+\bibitem{cte}Codex and Teo, The magic of free spheres, zenodo:24434373 (2026).
+
+\bibitem{co1}A. Connes, Cyclic cohomology, quantum group symmetries and the local index formula for $SU_q(2)$, {\it J. Inst. Math. Jussieu} {\bf 3} (2004), 17--68.
+
+\bibitem{cmo}A. Connes and H. Moscovici, Type III and spectral triples, {\it Aspects Math.} {\bf E38} (2008), 57--71.
+
+\bibitem{dlssv}L. Dabrowski, G. Landi, A. Sitarz, W. van Suijlekom and J.C. Varilly, The Dirac operator on $SU_q(2)$, {\it Comm. Math. Phys.} {\bf 259} (2005), 729--759.
+
+\bibitem{dsi}L. Dabrowski and A. Sitarz, Dirac operator on the standard Podle\'s quantum sphere, {\it Banach Center Publ.} {\bf 61} (2003), 49--58.
+
+\bibitem{dri}V.G. Drinfeld, Quantum groups, {\it Proc. ICM Berkeley} (1986), 798--820.
+
+\bibitem{esc}M. Enock and J.M. Schwartz, Kac algebras and duality of locally compact groups, Springer (1992).
+
+\bibitem{ewa}P. Etingof and C. Walton, Semisimple Hopf actions on commutative domains, {\it Adv. Math.} {\bf 251} (2014), 47--61.
+
+\bibitem{fts2}P. Feng and B. Tsygan, Hochschild and cyclic homology of quantum groups, {\it Comm. Math. Phys.} {\bf 140} (1991), 481--521.
+
+\bibitem{fim}P. Fima, Kazhdan's property T for discrete quantum groups, {\it Internat. J. Math.} {\bf 21} (2010), 47--65.
+
+\bibitem{frs}A. Freslon, Compact matrix quantum groups and their combinatorics, Cambridge Univ. Press (2023).
+
+\bibitem{fts}A. Freslon, F. Taipe and S. Wang, Classical actions of quantum permutation groups, arXiv:2306.17502.
+
+\bibitem{go1}D. Goswami, Quantum group of isometries in classical and noncommutative geometry, {\it Comm. Math. Phys.} {\bf 285} (2009), 141--160.
+
+\bibitem{go2}D. Goswami, Non-existence of genuine (compact) quantum symmetries of compact, connected smooth manifolds, {\it Adv. Math.} {\bf 369} (2020).
+
+\bibitem{gjo}D. Goswami and S. Joardar, Non-existence of faithful isometric action of compact quantum groups on compact, connected Riemannian manifolds, {\it Geom. Funct. Anal.} {\bf 28} (2018), 146--178.
+
+\bibitem{gro}D. Goswami and S. Roy, Faithful actions of locally compact quantum groups on classical spaces, {\it Lett. Math. Phys.} {\bf 107} (2017), 1375--1390.
+
+\bibitem{had}T. Hadfield, Twisted cyclic homology of all Podle\'s quantum spheres, {\it J. Geom. Phys.} {\bf 57} (2007), 339--351.
+
+\bibitem{hkr}T. Hadfield and U. Kr\"ahmer, Twisted homology of quantum SL(2), {\it K-Theory} {\bf 34} (2005), 327--360.
+
+\bibitem{hls}R. H\o egh-Krohn, M.B. Landstad and E. St\o rmer, Compact ergodic groups of automorphisms, {\it Ann. of Math.} {\bf 114} (1981), 75--86.
+
+\bibitem{hu1}H. Huang, Faithful compact quantum group actions on connected compact metrizable spaces, {\it J. Geom. Phys.} {\bf 70} (2013), 232--236.
+
+\bibitem{hu2}H. Huang, Invariant subsets under compact quantum group actions, {\it J. Noncommut. Geom.} {\bf 10} (2016), 447--469.
+
+\bibitem{izu}M. Izumi, Non-commutative Poisson boundaries and compact quantum group actions, {\it Adv. Math.} {\bf 169} (2002), 1--57.
+
+\bibitem{int}M. Izumi, S. Neshveyev and L. Tuset, Poisson boundary of the dual of $SU_q(n)$, {\it Comm. Math. Phys.} {\bf 262} (2006), 505--531.
+
+\bibitem{jim}M. Jimbo, A $q$-difference analogue of $U(\mathfrak g)$ and the Yang-Baxter equation, {\it Lett. Math. Phys.} {\bf 10} (1985), 63--69.
+
+\bibitem{jo2}V.F.R. Jones, Index for subfactors, {\it Invent. Math.} {\bf 72} (1983), 1--25.
+
+\bibitem{kse}J. Kaad and R. Senior, A twisted spectral triple for quantum SU(2), {\it J. Geom. Phys.} {\bf 62} (2012), 731--739.
+
+\bibitem{kne}M. Kalantar and M. Neufang, From quantum groups to groups, {\it Canad. J. Math.} {\bf 65} (2013), 1073--1094.
+
+\bibitem{kit}K. Kitamura, Classifiable $C^*$-algebras have quantum symmetries, arXiv:2609.16999.
+
+\bibitem{ksl}J. Krajczok and P.M. Soltan, Examples of compact quantum groups with $L^\infty(G)$ a factor, {\it J. Funct. Anal.} {\bf 286} (2024), 1--57.
+
+\bibitem{kwa}J. Krajczok and M. Wasilewski, On the von Neumann algebra of class functions on a compact quantum group, arXiv:2103.06216.
+
+\bibitem{kye}D. Kyed, $L^2$-homology for compact quantum groups, {\it Math. Scand.} {\bf 103} (2008), 111--129.
+
+\bibitem{kso}D. Kyed and P.M. Soltan, Property (T) and exotic quantum group norms, {\it J. Noncommut. Geom.} {\bf 6} (2012), 773--800.
+
+\bibitem{lra}R.G. Larson and D.E. Radford, Finite-dimensional cosemisimple Hopf algebras in characteristic 0 are semisimple, {\it J. Algebra} {\bf 117} (1988), 267--289.
+
+\bibitem{lro}R. Longo and J.E. Roberts, A theory of dimension, {\it K-Theory} {\bf 11} (1997), 103--159.
+
+\bibitem{mto}T. Masuda and R. Tomatsu, Classification of minimal actions of a compact Kac algebra with amenable dual, {\it Comm. Math. Phys.} {\bf 274} (2007), 487--551.
+
+\bibitem{mnw}T. Masuda, Y. Nakagami and J. Watanabe, Noncommutative differential geometry on the quantum SU(2). I. An algebraic viewpoint, {\it K-Theory} {\bf 4} (1990), 157--180.
+
+\bibitem{nat}S. Natale, Semisolvability of semisimple Hopf algebras of low dimension, {\it Mem. Amer. Math. Soc.} {\bf 186} (2007).
+
+\bibitem{ntu}S. Neshveyev and L. Tuset, Compact quantum groups and their representation categories, SMF (2013).
+
+\bibitem{pin}C. Pinzari, Growth rates of dimensional invariants of compact quantum groups and a theorem of H\o egh-Krohn, Landstad and St\o rmer, {\it Proc. Amer. Math. Soc.} {\bf 141} (2013), 895--907.
+
+\bibitem{pod}P. Podle\'s, Quantum spheres, {\it Lett. Math. Phys.} {\bf 14} (1987), 193--202.
+
+\bibitem{pwa}S. Popa and A. Wassermann, Actions of compact Lie groups on von Neumann algebras, {\it C. R. Acad. Sci. Paris Ser. I Math.} {\bf 315} (1992), 421--426.
+
+\bibitem{sol}P.M. Soltan, Quantum Bohr compactification, {\it Illinois J. Math.} {\bf 49} (2005), 1245--1270.
+
+\bibitem{tim}T. Timmermann, An invitation to quantum groups and duality, EMS (2008).
+
+\bibitem{to1}R. Tomatsu, A characterization of right coideals of quotient type and its application to classification of Poisson boundaries, {\it Comm. Math. Phys.} {\bf 275} (2007), 271--296.
+
+\bibitem{to2}R. Tomatsu, Product type actions of $G_q$, {\it Adv. Math.} {\bf 269} (2015), 162--196.
+
+\bibitem{to3}R. Tomatsu, Infinite tensor product actions of compact quantum groups, {\it Banach Center Publ.} {\bf 111} (2017), 145--152.
+
+\bibitem{tus}L. Tuset, Analysis and quantum groups, Springer (2022).
+
+\bibitem{ued}Y. Ueda, A minimal action of the compact quantum group $SU_q(n)$ on a full factor, {\it J. Math. Soc. Japan} {\bf 51} (1999), 449--461.
+
+\bibitem{vae}S. Vaes, Strictly outer actions of groups and quantum groups, {\it J. Reine Angew. Math.} {\bf 578} (2005), 147--184.
+
+\bibitem{vve}S. Vaes and R. Vergnioux, The boundary of universal discrete quantum groups, exactness, and factoriality, {\it Duke Math. J.} {\bf 140} (2007), 35--84.
+
+\bibitem{vd1}A. Van Daele, Discrete quantum groups, {\it J. Algebra} {\bf 180} (1996), 431--444.
+
+\bibitem{vd2}A. Van Daele, The Haar measure on finite quantum groups, {\it Proc. Amer. Math. Soc.} {\bf 125} (1997), 3489--3500.
+
+\bibitem{vdw}A. Van Daele and S. Wang, Universal quantum groups, {\it Internat. J. Math.} {\bf 7} (1996), 255--263.
+
+\bibitem{vyu}C. Voigt and R. Yuncken, Complex semisimple quantum groups and representation theory, Lecture Notes in Math. {\bf 2264}, Springer (2020).
+
+\bibitem{wa1}S. Wang, Free products of compact quantum groups, {\it Comm. Math. Phys.} {\bf 167} (1995), 671--692.
+
+\bibitem{wa2}S. Wang, Quantum symmetry groups of finite spaces, {\it Comm. Math. Phys.} {\bf 195} (1998), 195--211.
+
+\bibitem{wa3}S. Wang, Ergodic actions of universal quantum groups on operator algebras, {\it Comm. Math. Phys.} {\bf 203} (1999), 481--498.
+
+\bibitem{swa}S. Wang, $L_p$-improving convolution operators on finite quantum groups, {\it Indiana Univ. Math. J.} {\bf 65} (2016), 1609--1637.
+
+\bibitem{was}A. Wassermann, Coactions and Yang-Baxter equations for ergodic actions and subfactors, {\it London Math. Soc. Lecture Note Ser.} {\bf 136} (1988), 203--236.
+
+\bibitem{wo1}S.L. Woronowicz, Compact matrix pseudogroups, {\it Comm. Math. Phys.} {\bf 111} (1987), 613--665.
+
+\bibitem{wo2}S.L. Woronowicz, Twisted SU(2) group. An example of a noncommutative differential calculus, {\it Publ. Res. Inst. Math. Sci.} {\bf 23} (1987), 117--181.
+
+\bibitem{wo3}S.L. Woronowicz, Compact quantum groups, in ``Sym\'etries quantiques'' (Les Houches, 1995), North-Holland (1998), 845--884.
+
+\end{thebibliography}
+
+\end{document}
